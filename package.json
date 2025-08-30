@@ -1,0 +1,23 @@
+{
+  "name": "nexus-web",
+  "version": "1.0.0",
+  "description": "La mejor página del mundo — NEXUS",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --open=index.html --port=3000",
+    "serve": "http-server -p 3000"
+  },
+  "keywords": [
+    "nexus",
+    "web",
+    "html",
+    "css",
+    "js"
+  ],
+  "author": "Renato Barberis",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}

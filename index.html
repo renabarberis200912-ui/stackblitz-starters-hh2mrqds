@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEXUS — La mejor página del mundo</title>
+  <meta name="description" content="Un lugar donde aprender, crear y ayudar. Conocimiento abierto, colaboración global y experiencias hermosas." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%2300bfa5'/><text x='50' y='58' font-size='46' text-anchor='middle' fill='white' font-family='Arial'>N</text></svg>">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fuente opcional del sistema; si quieres, agrega Google Fonts aquí -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" data-section>
+    <a class="logo" href="#inicio" aria-label="Inicio NEXUS">
+      <span class="logo-mark" aria-hidden="true">N</span>
+      <span class="logo-text">NEXUS</span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+      <span class="bar" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="#conocimiento">Conocimiento</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#impacto">Impacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">La mejor página del mundo es la que te mejora a vos</h1>
+        <p class="lead">
+          Aprende de todo, crea con cualquiera, ayuda a quien lo necesite. Todo en un solo lugar.
+        </p>
+
+        <form class="search" role="search" aria-label="Buscar conocimiento">
+          <label for="q" class="sr-only">Buscar temas</label>
+          <input id="q" name="q" type="search" placeholder="Explorá: energía solar, lógica, dibujo digital…" />
+          <button type="submit">Buscar</button>
+        </form>
+
+        <div class="hero-stats" role="list" aria-label="Estadísticas destacadas">
+          <div role="listitem"><strong>1.2M+</strong><span>personas aprendiendo</span></div>
+          <div role="listitem"><strong>85k</strong><span>proyectos colaborativos</span></div>
+          <div role="listitem"><strong>190</strong><span>países conectados</span></div>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="conocimiento" class="features container" aria-labelledby="features-title">
+      <h2 id="features-title">Conocimiento, colaboración y belleza</h2>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>Conocimiento abierto</h3>
+          <p>Explicaciones claras, rutas de aprendizaje y ejemplos interactivos para todos los niveles.</p>
+          <a class="link" href="#">Ver rutas de aprendizaje →</a>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>Crear juntos</h3>
+          <p>Prototipos, repositorios y talleres en vivo. Sumate a equipos globales con un clic.</p>
+          <a class="link" href="#proyectos">Explorar proyectos →</a>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎨</div>
+          <h3>Experiencias hermosas</h3>
+          <p>Historias, visualizaciones y sonidos que convierten aprender en un placer.</p>
+          <a class="link" href="#experiencias">Probar demos →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="proyectos" class="container" aria-labelledby="projects-title">
+      <h2 id="projects-title">Proyectos en marcha</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="project-media" role="img" aria-label="Mapa solar interactivo"></div>
+          <div class="project-body">
+            <h3>Mapa Solar Abierto</h3>
+            <p>Calcula el potencial solar de tu techo con datos abiertos. Súmate con diseño, código o difusión.</p>
+            <div class="tags" aria-label="Etiquetas">
+              <span>clima</span><span>datos</span><span>web</span>
+            </div>
+            <button class="btn">Sumarme</button>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media" role="img" aria-label="Aula de lógica visual"></div>
+          <div class="project-body">
+            <h3>Aula de Lógica Visual</h3>
+            <p>Aprendé lógica con bloques visuales y desafíos cortos. Ideal para colegios.</p>
+            <div class="tags"><span>educación</span><span>ux</span><span>accesibilidad</span></div>
+            <button class="btn">Sumarme</button>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media" role="img" aria-label="Biblioteca de relatos sonoros"></div>
+          <div class="project-body">
+            <h3>Relatos Sonoros</h3>
+            <p>Biblioteca colaborativa de historias con ambientación. ¡Graba la tuya!</p>
+            <div class="tags"><span>audio</span><span>arte</span><span>comunidad</span></div>
+            <button class="btn">Sumarme</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experiencias" class="container experiences" aria-labelledby="exp-title">
+      <h2 id="exp-title">Probá una experiencia</h2>
+      <div class="exp-grid">
+        <button class="exp-card" aria-label="Lanzar demo visual">
+          <span>Demo Visual</span>
+        </button>
+        <button class="exp-card" aria-label="Lanzar paisajes sonoros">
+          <span>Paisajes Sonoros</span>
+        </button>
+        <button class="exp-card" aria-label="Lanzar simulador de ideas">
+          <span>Simulador de Ideas</span>
+        </button>
+      </div>
+      <p class="small">*Los botones son de muestra. Conectarás módulos reales en tu implementación.</p>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impacto" class="impact" aria-labelledby="impact-title">
+      <div class="container">
+        <h2 id="impact-title">Impacto real</h2>
+        <ul class="impact-list">
+          <li><strong>+4.8/5</strong> satisfacción promedio en escuelas rurales</li>
+          <li><strong>–32%</strong> de brecha digital en comunidades donde se implementa NEXUS</li>
+          <li><strong>+67%</strong> retención de conceptos vs. métodos tradicionales</li>
+        </ul>
+        <a class="btn btn-ghost" href="#">Ver historias</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="foot-title">
+    <div class="container">
+      <h2 id="foot-title" class="sr-only">Pie de página</h2>
+      <p>Hecho con ❤️ por personas de todo el mundo.</p>
+      <form class="newsletter" aria-label="Suscribirse a novedades">
+        <label for="email" class="sr-only">Correo</label>
+        <input id="email" name="email" type="email" placeholder="Tu correo" />
+        <button type="submit">Suscribirme</button>
+      </form>
+      <nav aria-label="Legal">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Accesible nav toggle
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    btn?.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
